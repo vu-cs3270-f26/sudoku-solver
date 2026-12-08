@@ -12,6 +12,8 @@ jobs:
       - name: Clone repository
         uses: actions/checkout@master
       - name: Build
+        working-directory: sudoku_solver
         run: cargo build --verbose
       - name: Run tests
+        working-directory: sudoku_solver
         run: cargo test --verbose

@@ -1,1 +1,24 @@
-# Specify any untracked files to ignore (if needed).
+*
+
+!.github
+!.github/workflows
+!.github/workflows/hw7.yml
+
+!.gitattributes
+!.gitignore
+!readme.md
+!hw7.md
+!github-actions.md
+!github-notes.md
+
+!sudoku_solver
+!sudoku_solver/Cargo.toml
+!sudoku_solver/Cargo.lock
+!sudoku_solver/src
+!sudoku_solver/src/main.rs
+!sudoku_solver/txt
+!sudoku_solver/txt/sudoku-impossible.txt
+!sudoku_solver/txt/sudoku-test1-solution.txt
+!sudoku_solver/txt/sudoku-test1.txt
+!sudoku_solver/txt/sudoku-test2-solution.txt
+!sudoku_solver/txt/sudoku-test2.txt
