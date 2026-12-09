@@ -23,9 +23,7 @@ and its completed solution (or "This puzzle has no solution" if no solution is f
 
 ## Questions
 
-### 1. Provide a description of two constructs/features of the language that you found interesting
-(or was new to you) that you liked. Do not just list the constructs/features, but provide a
-description and why you liked them.
+### 1. Provide a description of two constructs/features of the language that you found interesting (or was new to you) that you liked. Do not just list the constructs/features, but provide a description and why you liked them.
 
 I found Rust's method of initializing variables interesting. It uses "=" as the assignment
 operator, which is what I've come to expect from other languages I've used in the past, but it also
@@ -44,8 +42,7 @@ think about whether a variable or parameter needed to be mutable every time I wr
 thought it provided a good "descriptor" to each variable (i.e. it signaled clearly which variables
 were mutable).
 
-### 2. Provide a description of two constructs/features of the language that you disliked or was
-hard to understand. Do not just list the constructs/features, but provide a description and why you disliked them.
+### 2. Provide a description of two constructs/features of the language that you disliked or was hard to understand. Do not just list the constructs/features, but provide a description and why you disliked them.
 
 I did not enjoy the need for references and dereferencing when implementing functions. Initially,
 I didn't realize I  needed to think about which parameters should be references and which should
